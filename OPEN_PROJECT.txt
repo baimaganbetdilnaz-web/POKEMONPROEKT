@@ -1,0 +1,8 @@
+1) ZIP архивін толық шығарыңыз.
+2) Android Studio → Open → POKEVERSE папкасын таңдаңыз.
+3) Gradle JDK ретінде JDK 17 немесе 21 таңдаңыз (JDK 25 қолданбаңыз).
+4) Gradle Sync аяқталғанша күтіңіз.
+5) Эмуляторды немесе Android телефонды қосыңыз.
+6) Run 'app' басыңыз.
+
+Ескерту: бастапқы ZIP ішінде gradle-wrapper.jar және gradlew скрипттері болмаған. Егер Android Studio Wrapper қатесін берсе, Gradle 8.7 wrapper-ін Gradle орнатылған ортада қайта генерациялау керек.
