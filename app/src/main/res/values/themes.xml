@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PokeVerse" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#090B16</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_pokeverse</item>
+        <item name="postSplashScreenTheme">@style/Theme.PokeVerse.Main</item>
+    </style>
+
+    <style name="Theme.PokeVerse.Main" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#090B16</item>
+        <item name="android:statusBarColor">#090B16</item>
+        <item name="android:navigationBarColor">#171B2D</item>
+    </style>
+</resources>
